@@ -13,6 +13,10 @@ pinned: false
 
 This Streamlit app converts text into speech using **Google Text-to-Speech (gTTS)**. It supports multiple languages and generates high-quality MP3 output that can be played or downloaded in-browser.
 
+## 🌐 Live Demo
+
+👉 [Try it on Hugging Face Spaces](https://huggingface.co/spaces/rishikaa26/text-to-speech-rishika)
+
 ## ✨ Features
 
 - Convert any text to speech instantly
